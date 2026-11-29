@@ -1,4 +1,4 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&pause=&color=CCDDBD&width=435&lines=FORGIVE+AND+I+FORGET;I+KNOW+MY+AGE+AND+I+ACT+LIKE+IT;GOT+WHAT+YOU+CANT+RESIST;IM+A+PERFECT+ALL-AMERICAN+BITCH)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Cormorant&duration=4000&pause=50&delay=50&color=CCDDBD&width=435&lines=FORGIVE+AND+I+FORGET+;I+KNOW+MY+AGE+AND+I+ACT+LIKE+IT;GOT+WHAT+YOU+CANT+RESIST;IM+A+PERFECT+ALL-AMERICAN+BITCH)](https://git.io/typing-svg)
 
 hey there!
 
